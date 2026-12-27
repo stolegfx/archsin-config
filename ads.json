@@ -1,6 +1,6 @@
 {
   "ads": {
-    "enabled": true,
+    "enabled": false,
     "android": {
       "appKey": "b8cd0ea02b6da8a8a3515d5d9be150d8c9b76a8ee527a2b2"
     }
