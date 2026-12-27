@@ -1,0 +1,8 @@
+{
+  "ads": {
+    "enabled": false,
+    "android": {
+      "appKey": ""
+    }
+  }
+}
