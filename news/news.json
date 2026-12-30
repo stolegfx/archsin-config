@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-30",
+  "version": "1.0",
+  "pages": [
+    {
+      "title": "Tell us what you think",
+      "text": "Open Settings and tap Feedback. Found a bug or have an idea? Your message goes straight to the developer.",
+      "image": "feedback.jpg"
+    },
+    {
+      "title": "A new Settings screen",
+      "text": "Everything has its own card now, and Global Reset is clearly set apart. You can read this news there again.",
+      "image": "settings.jpg"
+    },
+    {
+      "title": "Strength training fixed",
+      "text": "Waiting too long for a strike now counts as a normal miss. The strange error message is gone.",
+      "image": "strength.jpg"
+    }
+  ]
+}
